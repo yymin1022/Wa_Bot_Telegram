@@ -111,7 +111,7 @@ async def sendWaMessage(message, update, context):
                 requests.post,
                 url,
                 json=requestData,
-                timeout=10
+                timeout=30
             )
             resultData = response.json()
         except Exception as e:
